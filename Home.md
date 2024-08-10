@@ -1,0 +1,1 @@
+Welcome to the AlbertaGameJam_2024 wiki!
